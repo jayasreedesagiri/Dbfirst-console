@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jayas\\Source\\Repos\\DbFirst - Console\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6ECC815D-C72F-4444-BCB4-EFD13C411B30}|DbFirst - Console\\DbFirst - Console.csproj|c:\\users\\jayas\\source\\repos\\dbfirst - console\\dbfirst - console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ECC815D-C72F-4444-BCB4-EFD13C411B30}|DbFirst - Console\\DbFirst - Console.csproj|solutionrelative:dbfirst - console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ECC815D-C72F-4444-BCB4-EFD13C411B30}|DbFirst - Console\\DbFirst - Console.csproj|c:\\users\\jayas\\source\\repos\\dbfirst - console\\dbfirst - console\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ECC815D-C72F-4444-BCB4-EFD13C411B30}|DbFirst - Console\\DbFirst - Console.csproj|solutionrelative:dbfirst - console\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6ECC815D-C72F-4444-BCB4-EFD13C411B30}|DbFirst - Console\\DbFirst - Console.csproj|c:\\users\\jayas\\source\\repos\\dbfirst - console\\dbfirst - console\\models\\efcorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6ECC815D-C72F-4444-BCB4-EFD13C411B30}|DbFirst - Console\\DbFirst - Console.csproj|solutionrelative:dbfirst - console\\models\\efcorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\jayas\\Source\\Repos\\DbFirst - Console\\DbFirst - Console\\Models\\User.cs",
+              "RelativeDocumentMoniker": "DbFirst - Console\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\jayas\\Source\\Repos\\DbFirst - Console\\DbFirst - Console\\Models\\User.cs",
+              "RelativeToolTip": "DbFirst - Console\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:03:31.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EfcoreContext.cs",
+              "DocumentMoniker": "C:\\Users\\jayas\\Source\\Repos\\DbFirst - Console\\DbFirst - Console\\Models\\EfcoreContext.cs",
+              "RelativeDocumentMoniker": "DbFirst - Console\\Models\\EfcoreContext.cs",
+              "ToolTip": "C:\\Users\\jayas\\Source\\Repos\\DbFirst - Console\\DbFirst - Console\\Models\\EfcoreContext.cs",
+              "RelativeToolTip": "DbFirst - Console\\Models\\EfcoreContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:00:57.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jayas\\Source\\Repos\\DbFirst - Console\\DbFirst - Console\\Program.cs",
+              "RelativeDocumentMoniker": "DbFirst - Console\\Program.cs",
+              "ToolTip": "C:\\Users\\jayas\\Source\\Repos\\DbFirst - Console\\DbFirst - Console\\Program.cs",
+              "RelativeToolTip": "DbFirst - Console\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T09:59:22.436Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
